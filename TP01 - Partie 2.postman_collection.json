@@ -1,0 +1,122 @@
+{
+  "info": {
+    "_postman_id": "f9e326d7-49b8-41c8-a1ca-e067f061cc34",
+    "name": "TP01 - Partie 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50238501",
+    "_collection_link": "https://go.postman.co/collection/50238501-f9e326d7-49b8-41c8-a1ca-e067f061cc34?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Liste des articles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "OPTIONS - Test CORS",
+      "request": {
+        "method": "OPTIONS",
+        "header": [
+          {
+            "key": "Origin",
+            "value": "\thttp://localhost:4200"
+          },
+          {
+            "key": "Access-Control-Request-Method",
+            "value": "\tPOST"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST - Ajouter un article",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"Clavier\",\r\n    \"description\": \"Clavier mécanique USB\",\r\n    \"imageUrl\": \"https://example.com/clavier.jpg\",\r\n    \"price\": 250,\r\n    \"userId\": \"user2\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Accueil",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Après POST",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Contact",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
